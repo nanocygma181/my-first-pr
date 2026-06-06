@@ -2,7 +2,7 @@
 
 A place to experiment with Claude Code.
 
-## Geting Started
+## Getting Started
 
 Clone the repo and start exploring.
 
